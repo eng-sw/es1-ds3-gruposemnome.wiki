@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 * RNF001. Plataforma disponível em português.
 * RNF002. Todas as páginas do site devem seguir o layout do [Dorne](https://colorlib.com/wp/template/dorne/) do Framework Bootstrap.
+* RNF003. Durante o preenchimento de algum campo de texto, a setas do teclado devem facilitar o processo caso seja necessário percorrer alguma palavra do campo.
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
