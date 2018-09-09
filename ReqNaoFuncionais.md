@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 * RNF004. Em caso de perda de conexão, o servidor principal de reiniciar em até 5min.
 * RNF005. O sistema deve suportar até 1000 usuários. 
-* RNF006.
+* RNF006. Os dados relacionados à análise enviados pelo usuário serão criptografados dando acesso única e exclusivamente ao administrador.
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
 * RNF007. Tempo de resposta para a postagem de comentário deve ser de até 30seg com internet estável.
