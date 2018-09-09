@@ -20,7 +20,7 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
 * RNF007. Tempo de resposta para a postagem de comentário deve ser de até 30seg com internet estável.
 * RNF008. A pesquisa por categoria não pode ultrapassar 30 segundos no retorno das informações.
-*RNF009. 
+* RNF009. O sistema de login deve verificar os dados no banco de dados em até 10 segundos.
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
