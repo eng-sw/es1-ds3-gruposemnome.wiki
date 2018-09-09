@@ -33,7 +33,11 @@ Em {usuário realiza envio}
 3.2 O usuário informa localização.
 3.3 O caso de uso retorna ao caso de uso base em {usuário realiza envio}.
 
-## Fluxos Alternativos:  
+1.3 Enviar material categoria filmes(concreto)
+Em{usuário realiza envio}
+3.1 O sistema solicita categoria do filme
+3.2 Usuário informa a categoria do filme
+3.3 Caso de uso retorna ao caso de uso base em {usuário realiza envio}.
 
 <a name="a1"/>    
 
