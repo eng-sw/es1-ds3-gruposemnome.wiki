@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
-* RNF001. Descrição do requisito 1.
+* Plataforma disponível em português.
 * RNF002. Descrição do requisito 2.
 
 ## Confiabilidade
