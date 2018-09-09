@@ -27,11 +27,11 @@ Fluxo Básico
 2. O sistema solicita os dados do material.
 3. {usuário seleciona categoria}
 4. 
-# 1.2 Enviar material categoria ponto turístico (concreto) 
-##  Em {usuário seleciona categoria}
-## 3.1 O sistema solicita localização.
-## 3.2 O usuário informa localização.
-## 3.3 O caso de uso retorna ao caso de uso base em {usuário seleciona categoria}.
+1.2 Enviar material categoria ponto turístico (concreto) 
+Em {usuário seleciona categoria}
+3.1 O sistema solicita localização.
+3.2 O usuário informa localização.
+3.3 O caso de uso retorna ao caso de uso base em {usuário seleciona categoria}.
 
 1.3 Enviar material categoria filmes(concreto)
 Em {usuário seleciona categoria}
