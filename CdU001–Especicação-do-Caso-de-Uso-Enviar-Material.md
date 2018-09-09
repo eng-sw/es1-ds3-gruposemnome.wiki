@@ -20,6 +20,19 @@ P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./protot
 P3. O ator escolhe a opção de consulta. ([A1](#a1))   
 P4. ...
 
+
+1.1 Enviar Material (abstrato)
+Fluxo Básico
+1. O usuário solicita envio de material.
+2. O sistema solicita os dados do material.
+3. {usuário realiza envio}
+4. 
+1.2 Enviar material categoria ponto turístico (concreto) 
+Em {usuário realiza envio}
+3.1 O sistema solicita localização.
+3.2 O usuário informa localização.
+3.3 O caso de uso retorna ao caso de uso base em {usuário realiza envio}.
+
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
