@@ -39,6 +39,12 @@ Em {usuário seleciona categoria}
 3.2 Usuário informa a categoria do filme
 3.3 Caso de uso retorna ao caso de uso base em {usuário seleciona categoria}.
 
+1.4 Enviar material categoria Restaurante(concreto)
+Em {usuário seleciona categoria}
+3.1 O sistema solicita nome do restaurante
+3.2 O usuário informa o nome do restaurante 
+3.3  O caso de uso retorna ao caso de uso base em {usuário seleciona categoria}.
+
 <a name="a1"/>    
 
 ### A1 Título do Fluxo  
