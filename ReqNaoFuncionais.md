@@ -13,16 +13,16 @@ Data|Versão|Descrição|Autor
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-* RNF003. Tempo de resposta para a postagem de comentário é de até 30seg com internet estável.
+* RNF003. Tempo de resposta para a postagem de comentário deve ser de até 30seg com internet estável.
 * RNF004. Descrição do requisito 4.
 
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
-* RNF006. Tempo de resposta para a postagem de comentário é de até 30seg com internet estável.
+* RNF006. Tempo de resposta para a postagem de comentário deve ser de até 30seg com internet estável.
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
-* RNF007. Sistema funciona adequadamente em todas em versões do Chrome.
+* RNF007. Sistema deve funcionar adequadamente em todas em versões do Chrome.
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
