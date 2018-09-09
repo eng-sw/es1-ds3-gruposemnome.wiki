@@ -13,8 +13,8 @@ Data|Versão|Descrição|Autor
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-* RNF003. Tempo de resposta para a postagem de comentário deve ser de até 30seg com internet estável.
-* RNF004. Descrição do requisito 4.
+* RNF004. Em caso de perda de conexão, o servidor principal de reiniciar em até 5min.
+* RNF005. 
 
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
