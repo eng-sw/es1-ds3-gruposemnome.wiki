@@ -24,3 +24,4 @@ Data|Versão|Descrição|Autor
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
 * RNF007. Sistema deve funcionar adequadamente em todas em versões do Chrome.
 * RNF008. Uma manutenção semestral será feita com o objetivo de corrigir bugs, possíveis erros de implementação, além de atualizar o sistema com o objetivo de trazer maior conforto para os usuários.
+* RNF009. O sistema de envio de imagens deve suportar arquivos de até 20MB.
