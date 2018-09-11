@@ -31,7 +31,7 @@ Conteúdo: Seu conteúdo foi enviado para avaliação com sucesso.
 Título: Conteúdo com dados inválidos.
 Conteúdo: Suas informações contem dados inválidos, verifique e envie novamente.
 
-##MSG003:
+### MSG003:
 Título: Confirmação de cancelamento.
 Conteúdo: A requisição foi cancelada, dados perdidos!
 
