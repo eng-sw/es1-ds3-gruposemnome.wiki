@@ -45,7 +45,7 @@ A2.3. Passo do fluxo alternativo.
 
 E1.1. Em P4 o usuário requisita o envio dos dados.  
 
-E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. (RNG005)(MSG002)  
+E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng005))([MSG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg002))  
 
 E1.3. O sistema requisita os dados novamente.  
 
