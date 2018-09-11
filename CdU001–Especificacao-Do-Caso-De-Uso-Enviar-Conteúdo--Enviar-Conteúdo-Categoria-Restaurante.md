@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>  
+<img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(Enviar Conteúdo)"/>  
 
 Resumo: resumo do caso de uso.  
 
