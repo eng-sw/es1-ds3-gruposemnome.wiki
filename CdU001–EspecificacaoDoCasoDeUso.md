@@ -9,7 +9,8 @@ Data|Versão|Descrição|Autor
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 Resumo: resumo do caso de uso.
 Tipo: Abstrato
-`<br>`Atores: 
+Atores:  
+ 
 Primário: Usuário
 Fluxo Principal de Eventos:
 P1. O usuário se autentica no sistema.
