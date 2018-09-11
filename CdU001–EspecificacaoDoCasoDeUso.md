@@ -6,16 +6,24 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
-Resumo: resumo do caso de uso.
-Tipo: Abstrato
+<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>  
+
+Resumo: resumo do caso de uso.  
+
+Tipo: Abstrato  
+
 Atores:  
  
-Primário: Usuário
-Fluxo Principal de Eventos:
-P1. O usuário se autentica no sistema.
-P2. O sistema apresenta sua tela inicial. (IV001, RNG001, MSG001 )
-P3. O usuário solicita enviar material.
+Primário: Usuário  
+
+Fluxo Principal de Eventos:  
+
+P1. O usuário se autentica no sistema.  
+
+P2. O sistema apresenta sua tela inicial. (IV001, RNG001, MSG001 )  
+
+P3. O usuário solicita enviar material.  
+
 P4. O sistema redireciona o usuário para um formulário. (IV002, RNG002)
 P5. O usuário preenche as informações e seleciona a categoria. (A1) 
 P6. O sistema valida as informações. (RNG003, MSG002)
