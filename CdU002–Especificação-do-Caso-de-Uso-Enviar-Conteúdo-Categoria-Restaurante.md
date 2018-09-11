@@ -52,7 +52,7 @@ A2.3. Passo do fluxo alternativo.
 
 ## Fluxos de Exceção:  
 
-E1. O usuário tenta enviar mais de um parecer por dia.  
+### E1. O usuário tenta enviar mais de um parecer por dia.  
 
 E1.1 Em P5 o sistema valida se aquele usuário já enviou algum parecer no dia.  
 
