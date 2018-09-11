@@ -17,13 +17,13 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:
 P1. Em {O usuário seleciona uma categoria}  
   
-P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002)) (A1)
+P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002)) ([A1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU002%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Enviar-Conte%C3%BAdo-Categoria-Restaurante#a1-o-usu%C3%A1rio-clica-no-bot%C3%A3o-cancelar))
 
 P3. O usuário preenche as informações.  
     
 P4. O usuário requisita o envio do parecer.  ([RNG006](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng006))  
 
-P5. O sistema valida se já foi enviado algum parecer por aquele usuário no dia.  (E1)
+P5. O sistema valida se já foi enviado algum parecer por aquele usuário no dia.  ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU002%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Enviar-Conte%C3%BAdo-Categoria-Restaurante#e1-o-usu%C3%A1rio-tenta-enviar-mais-de-um-parecer-por-dia))
 
 P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))  
 
