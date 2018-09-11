@@ -35,14 +35,15 @@ P5. O caso de uso se encerra.
 
 # Fluxos Alternativos:  
 
-### A1. O Usuário informa dados inválidos.
-
-A1.1. Em P4 o sistema requisita o envio dos dados.
-
-A1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng005))([MSG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg002))
-
-A1.3. O sistema requisita os dados novamente.
-
-A1.4. O caso de uso volta para o caso de uso base em {O usuário requisita o envio dos dados}
-
 # Fluxos de Exceção:  
+
+### E1. O Usuário informa dados inválidos.
+
+E1.1. Em P4 o sistema requisita o envio dos dados.
+
+E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng005))([MSG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg002))
+
+E1.3. O sistema requisita os dados novamente.
+
+E1.4. O caso de uso volta para o caso de uso base em {O usuário requisita o envio dos dados}
+
