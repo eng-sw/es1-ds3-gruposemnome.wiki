@@ -15,7 +15,8 @@ Tipo: Abstrato
 **Atores**:  
  
 * Primário: Usuário  
-* Secundário: -
+
+* Secundário: -  
 
 # Fluxo Principal de Eventos:  
 
