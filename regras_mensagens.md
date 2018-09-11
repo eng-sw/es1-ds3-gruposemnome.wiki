@@ -14,8 +14,9 @@ Categorias disponíveis: Restaurantes, Pontos Turísticos e Filmes.
 Formulário categoria Restaurante contento: nome, idade, e-mail, localização, serviços,resenha,imagem;
 ### RNG003  
 Formulário categoria Ponto Turístico contento:  nome, idade, e-mail, localização, ponto histórico, resenha, imagem;
-***
-
+### RNG004 
+### RNG005
+Dados informados incorretamente, como por exemplo: dados não preenchidos, email não cadastrado, formato de imagem não aceito pelo sistema.
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
@@ -24,4 +25,5 @@ Titulo: Conteúdo enviado para avaliação.
 Conteúdo: Seu conteúdo foi enviado para avaliação com sucesso.
 
 ### MSG002:  
-Mensagem a ser apresentada...
+Título: Conteúdo com dados inválidos.
+Conteúdo: Suas informações contem dados inválidos, verifique e envie novamente.
