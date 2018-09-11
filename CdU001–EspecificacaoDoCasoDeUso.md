@@ -16,7 +16,7 @@ Atores:
  
 Primário: Usuário  
 
-Fluxo Principal de Eventos:  
+# Fluxo Principal de Eventos:  
 
 P1. O usuário se autentica no sistema.  
 
