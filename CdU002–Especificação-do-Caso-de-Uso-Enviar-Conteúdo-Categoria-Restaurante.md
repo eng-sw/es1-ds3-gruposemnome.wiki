@@ -52,8 +52,10 @@ A2.3. Passo do fluxo alternativo.
 
 ## Fluxos de Exceção:  
 
-E1. O usuário tenta enviar mais de um parecer por dia
-E1.1 Em P5 o sistema valida se aquele usuário já enviou algum parecer no dia.
-E1.2 O sistema envia uma mensagem de erro ao usuário. ([MSG004](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg004))
-E1.3 O caso de uso se encerra.
-### 
+E1. O usuário tenta enviar mais de um parecer por dia.  
+
+E1.1 Em P5 o sistema valida se aquele usuário já enviou algum parecer no dia.  
+
+E1.2 O sistema envia uma mensagem de erro ao usuário. ([MSG004](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg004))  
+
+E1.3 O caso de uso se encerra.  
