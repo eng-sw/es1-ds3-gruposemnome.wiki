@@ -23,6 +23,7 @@ Tipo: Abstrato
 P1. O usuário solicita enviar parecer. 
 
 P2. O sistema apresenta um menu estendido com categorias. ([IV001](https://eng-sw.github.io/es1-ds3-gruposemnome/homeOk), [RNG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng001), MSG001)  
+
 P3. {O usuário seleciona uma categoria}.  
 
 P4. O sistema requisita envio de conteúdo. (E1)
