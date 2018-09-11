@@ -37,3 +37,8 @@ Conteúdo: Suas informações contem dados inválidos, verifique e envie novamen
 Título: Confirmação de cancelamento.
 Conteúdo: A requisição foi cancelada, dados perdidos!
 
+### MSG004:
+Título: Erro ao enviar parecer.
+Conteúdo: Erro! Você já enviou um parecer hoje.
+
+
