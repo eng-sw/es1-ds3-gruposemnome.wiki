@@ -11,15 +11,17 @@ Data|Versão|Descrição|Autor
 ### RNG001  
 Categorias disponíveis: Restaurantes, Pontos Turísticos e Filmes.
 ### RNG002  
-Formulário categoria Restaurante contento: nome, idade, e-mail, endereço, serviços,imagem;
+Formulário categoria Restaurante contento: nome, idade, e-mail, localização, serviços,resenha,imagem;
 ### RNG003  
-Formulário categoria Ponto contento:
+Formulário categoria Ponto Turístico contento:  nome, idade, e-mail, localização, ponto histórico, resenha, imagem;
 ***
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+Titulo: Conteúdo enviado para avaliação.
+Conteúdo: Seu conteúdo foi enviado para avaliação com sucesso.
+
 ### MSG002:  
 Mensagem a ser apresentada...
