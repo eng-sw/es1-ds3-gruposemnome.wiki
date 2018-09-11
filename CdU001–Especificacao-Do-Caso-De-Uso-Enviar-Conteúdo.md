@@ -26,7 +26,7 @@ P2. O sistema apresenta um menu estendido com categorias. ([IV001](https://eng-s
 
 P3. {O usuário seleciona uma categoria}.  
 
-P4. O sistema requisita envio de conteúdo. ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU001%E2%80%93Especificacao-Do-Caso-De-Uso-Enviar-Conte%C3%BAdo#e1-o-usu%C3%A1rio-informa-dados-inv%C3%A1lidos))
+P4. O sistema requisita envio de conteúdo. (A1)
 
 P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))
 
@@ -35,22 +35,14 @@ P5. O caso de uso se encerra.
 
 # Fluxos Alternativos:  
 
-A2. 
+### A1. O Usuário informa dados inválidos.
 
-A2.1.   
+A1.1. Em P4 o sistema requisita o envio dos dados.
 
-A2.2. Passo do fluxo alternativo.  
+A1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng005))([MSG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg002))
 
-A2.3. Passo do fluxo alternativo.  
+A1.3. O sistema requisita os dados novamente.
+
+A1.4. O caso de uso volta para o caso de uso base em {O usuário requisita o envio dos dados}
 
 # Fluxos de Exceção:  
-
-### E1. O Usuário informa dados inválidos.
-
-E1.1. Em P4 o usuário requisita o envio dos dados.
-
-E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng005))([MSG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg002))
-
-E1.3. O sistema requisita os dados novamente.
-
-E1.4. O caso de uso se encerra.
