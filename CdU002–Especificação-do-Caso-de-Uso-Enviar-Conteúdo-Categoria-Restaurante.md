@@ -42,14 +42,6 @@ A1.2. O sistema exibe uma mensagem de confirmação. ([MSG006](https://github.co
 
 A1.3. O caso de uso se encerra.  
 
-
-<a name="a2"/>
-
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
-
 ## Fluxos de Exceção:  
 
 ### E1. O usuário tenta enviar mais de um parecer por dia.  
