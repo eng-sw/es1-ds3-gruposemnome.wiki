@@ -43,13 +43,20 @@ A1.2. O sistema valida as informações. (RNG003, MSG002)
 A1.3. O caso de uso se encerra.  
 
 
-A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.
-A2.2. Passo do fluxo alternativo.
-A2.3. Passo do fluxo alternativo.
+A2. Título do fluxo.  
 
-Fluxos de Exceção:
-E1. Título do fluxo.
-E1.1. Passo do fluxo.
-E1.2. Passo do fluxo.
-E1.3. Passo do fluxo.
+A2.1. Passo do fluxo alternativo.  
+
+A2.2. Passo do fluxo alternativo.  
+
+A2.3. Passo do fluxo alternativo.  
+
+# Fluxos de Exceção:  
+
+E1. Título do fluxo.  
+
+E1.1. Passo do fluxo.  
+
+E1.2. Passo do fluxo.  
+
+E1.3. Passo do fluxo.  
