@@ -15,10 +15,11 @@ Data|Versão|Descrição|Autor
  - Secundário: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+P1. Em {O usuário seleciona uma categoria}  
+P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002))
+P3. O usuário preenche as informações.    
+P4. O usuário requisita o envio. (E1)
+P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))
 
 ## Fluxos Alternativos:  
 
@@ -40,7 +41,12 @@ A2.3. Passo do fluxo alternativo.
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.
+### E1. O Usuário informa dados inválidos.  
+
+E1.1. Em P4 o usuário requisita o envio dos dados.  
+
+E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. (RNG005)(MSG002)  
+
+E1.3. O sistema requisita os dados novamente.  
+
+E1.4. O caso se encerra.  
