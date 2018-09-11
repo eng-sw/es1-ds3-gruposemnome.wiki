@@ -16,10 +16,15 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 P1. Em {O usuário seleciona uma categoria}  
-P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002))
-P3. O usuário preenche as informações.    
-P4. O usuário requisita o envio. (E1)
-P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))
+  
+P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002))  
+
+P3. O usuário preenche as informações.  
+    
+P4. O usuário requisita o envio. (E1)  
+
+P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))  
+
 
 ## Fluxos Alternativos:  
 
