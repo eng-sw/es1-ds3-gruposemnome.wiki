@@ -21,7 +21,9 @@ P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001
 
 P3. O usuário preenche as informações.  
     
-P4. O usuário requisita o envio.  
+P4. O usuário requisita o envio do parecer.  ([RNG006](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng006))  
+
+P5. O sistema valida se já foi enviado algum parecer por aquele usuário no dia.  (E1)
 
 P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))  
 
@@ -50,6 +52,8 @@ A2.3. Passo do fluxo alternativo.
 
 ## Fluxos de Exceção:  
 
-<a name="e1"/>
-
+E1. O usuário tenta enviar mais de um parecer por dia
+E1.1 Em P5 o sistema valida se aquele usuário já enviou algum parecer no dia.
+E1.2 O sistema envia uma mensagem de erro ao usuário. ([MSG004](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg004))
+E1.3 O caso de uso se encerra.
 ### 
