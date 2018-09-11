@@ -12,9 +12,10 @@ Resumo: resumo do caso de uso.
 
 Tipo: Abstrato  
 
-Atores:  
+**Atores**:  
  
-Primário: Usuário  
+* Primário: Usuário  
+* Secundário: -
 
 # Fluxo Principal de Eventos:  
 
