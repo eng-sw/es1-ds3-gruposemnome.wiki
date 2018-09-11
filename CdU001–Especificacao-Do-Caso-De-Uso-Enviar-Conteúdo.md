@@ -26,7 +26,9 @@ P2. O sistema apresenta um menu estendido com categorias. ([IV001](https://eng-s
 
 P3. {O usuário seleciona uma categoria}.  
 
-P4. O sistema requisita envio de conteúdo. (E1)
+P4. O sistema requisita envio de conteúdo. ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU001%E2%80%93Especificacao-Do-Caso-De-Uso-Enviar-Conte%C3%BAdo#e1-o-usu%C3%A1rio-informa-dados-inv%C3%A1lidos))
+
+P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))
 
 P5. O caso de uso se encerra.
   
