@@ -12,7 +12,8 @@ Data|Versão|Descrição|Autor
 Categorias disponíveis: Restaurantes, Pontos Turísticos e Filmes.
 ### RNG002  
 Formulário categoria Restaurante contento: nome, idade, e-mail, endereço, serviços,imagem;
-
+### RNG003  
+Formulário categoria Ponto contento:
 ***
 
 ## 2. Mensagens do Sistema  
