@@ -25,6 +25,8 @@ P4. O usuário requisita o envio. (E1)
 
 P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))  
 
+P6. O caso de uso se encerra.
+
 
 ## Fluxos Alternativos:  
 
