@@ -54,4 +54,4 @@ E1.2. O sistema verifica os dados preenchidos e imprime uma mensagem. ([RNG005](
 
 E1.3. O sistema requisita os dados novamente.  
 
-E1.4. O caso se encerra.  
+E1.4. O caso de uso se encerra.  
