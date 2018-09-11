@@ -18,6 +18,8 @@ Formulário categoria Ponto Turístico contento:  nome, idade, e-mail, localiza�
 Formulário  categoria Filme contendo: nome, idade, e-mail,diretor,categoria,resenha,imagem;
 ### RNG005
 Dados informados incorretamente, como por exemplo: dados não preenchidos, email não cadastrado, formato de imagem não aceito pelo sistema.
+### RNG006
+O usuário pode apenas fazer um envio de parecer diário.
 
 
 ## 2. Mensagens do Sistema  
