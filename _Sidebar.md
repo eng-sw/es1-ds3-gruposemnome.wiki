@@ -7,7 +7,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso Enviar Conteúdo](./CdU001–Especificacao-Do-Caso-De-Uso-Enviar-Conteúdo--Enviar-Conteúdo-Categoria-Restaurante)
+ - [CdU001 - Especificação Do Caso De Uso Enviar Conteúdo](./CdU001–Especificacao-Do-Caso-De-Uso-Enviar-Conteúdo)
  - [CdU002 - Especificação Do Caso De Uso Enviar Conteúdo Categoria Restaurante](./CdU002–Especificação-do-Caso-de-Uso-Enviar-Conteúdo-Categoria-Restaurante)
 
 ### Teste de Software
