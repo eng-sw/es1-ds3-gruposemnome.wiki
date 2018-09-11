@@ -20,10 +20,11 @@ Tipo: Abstrato
 
 # Fluxo Principal de Eventos:  
 
-P1. O usuário se autentica no sistema.  
+P1. O usuário solicita enviar parecer.
 
-P2. O sistema apresenta sua tela inicial. (IV001, RNG001, MSG001 )  
-
+P2. O sistema apresenta um menu estendido com categorias. ([IV001](https://eng-sw.github.io/es1-ds3-gruposemnome/homeOk), RNG001, MSG001)  
+P3. {O usuário seleciona uma categoria}. 
+P4. //O sistema apresenta um formulário para envio
 P3. O usuário solicita enviar material.  
 
 P4. O sistema redireciona o usuário para um formulário. (IV002, RNG002)  
