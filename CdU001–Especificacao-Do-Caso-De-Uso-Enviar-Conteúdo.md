@@ -43,7 +43,7 @@ A2.3. Passo do fluxo alternativo.
 
 # Fluxos de Exceção:  
 
-E1. O Usuário informa dados inválidos.
+### E1. O Usuário informa dados inválidos.
 
 E1.1. Em P4 o usuário requisita o envio dos dados.
 
