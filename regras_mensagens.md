@@ -15,8 +15,11 @@ Formulário categoria Restaurante contento: nome, idade, e-mail, localização, 
 ### RNG003  
 Formulário categoria Ponto Turístico contento:  nome, idade, e-mail, localização, ponto histórico, resenha, imagem;
 ### RNG004 
+Formulário  categoria Filme contendo: nome, idade, e-mail,diretor,categoria,resenha,imagem;
 ### RNG005
 Dados informados incorretamente, como por exemplo: dados não preenchidos, email não cadastrado, formato de imagem não aceito pelo sistema.
+
+
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
