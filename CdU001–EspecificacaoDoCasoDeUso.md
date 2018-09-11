@@ -26,15 +26,22 @@ P2. O sistema apresenta sua tela inicial. (IV001, RNG001, MSG001 )
 
 P3. O usuário solicita enviar material.  
 
-P4. O sistema redireciona o usuário para um formulário. (IV002, RNG002)
-P5. O usuário preenche as informações e seleciona a categoria. (A1) 
-P6. O sistema valida as informações. (RNG003, MSG002)
+P4. O sistema redireciona o usuário para um formulário. (IV002, RNG002)  
 
-Fluxos Alternativos:
-A1 Enviar material Categoria Restaurante
-A1.1. Em P5, o usuário preenche as informações e seleciona a categoria restaurante.
-A1.2. O sistema valida as informações. (RNG003, MSG002)
-A1.3. O caso de uso se encerra.
+P5. O usuário preenche as informações e seleciona a categoria. (A1)  
+
+P6. O sistema valida as informações. (RNG003, MSG002)  
+
+# Fluxos Alternativos:  
+
+A1 Enviar material Categoria Restaurante  
+
+A1.1. Em P5, o usuário preenche as informações e seleciona a categoria restaurante.  
+
+A1.2. O sistema valida as informações. (RNG003, MSG002)  
+
+A1.3. O caso de uso se encerra.  
+
 
 A2. Título do fluxo.
 A2.1. Passo do fluxo alternativo.
