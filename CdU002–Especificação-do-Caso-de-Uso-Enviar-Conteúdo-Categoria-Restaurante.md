@@ -17,7 +17,7 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:
 P1. Em {O usuário seleciona uma categoria}  
   
-P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002))  
+P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002)) (A1)
 
 P3. O usuário preenche as informações.  
     
@@ -32,10 +32,14 @@ P6. O caso de uso volta para o caso de uso base em {O usuário seleciona uma cat
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+### A1 O usuário clica no botão cancelar.  
+
+A1.1. O usuário clica no botão cancelar do formulário. (IV005)  
+
+A1.2. O sistema exibe uma mensagem de confirmação. ([MSG006](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg003))  
+
+A1.3. O caso de uso se encerra.  
+
 
 <a name="a2"/>
 
