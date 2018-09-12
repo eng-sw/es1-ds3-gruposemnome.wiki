@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo)"/>
+<img src="es1-ds3-gruposemnome/fotoGitt.jpg"/>
 
 *Resumo*: resumo do caso de uso.  
 *Tipo*: Concreto / Abstrato  
@@ -27,7 +27,7 @@ P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004(https://e
 P5. O administrador seleciona um material. ([A1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a1-o-administrador-seleciona-o-bot%C3%A3o-submeter)) ([A2](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a2-o-administrador-seleciona-o-bot%C3%A3o-excluir))  
  
 
-## Fluxos Alternativos
+## Fluxos    
 
 ### A1 O administrador seleciona o botão submeter.  
 
