@@ -42,10 +42,10 @@ Conteúdo: A requisição foi cancelada, dados perdidos!
 Título: Erro ao enviar parecer.
 Conteúdo: Erro! Você já enviou um parecer hoje.
 
-## MSG005:
+### MSG005:
 Título: Erro ao enviar email aos envolvidos.
 Conteúdo: Sem conexão com a internet, por favor, tente novamente! Os emails não foram enviados.
 
-###MSG006:
+### MSG006:
 Título: Erro de autenticação do usuário.
 Conteúdo: Não foi possível realizar seu login como administrador. Verifique seus dados.
