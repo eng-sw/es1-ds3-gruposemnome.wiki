@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante)>(Gerar Alerta de Email)"/>  
 
-**Resumo**: Caso de uso utilizado para enviar um parecer sobre um dos temas abordados no blog(Restaurantes , Pontos Turísticos e Filmes)
+**Resumo**: Especificação de caso de uso utilizado para enviar um parecer sobre um dos temas abordados no blog(Restaurantes , Pontos Turísticos e Filmes)
 
 **Tipo**: Abstrato  
 
