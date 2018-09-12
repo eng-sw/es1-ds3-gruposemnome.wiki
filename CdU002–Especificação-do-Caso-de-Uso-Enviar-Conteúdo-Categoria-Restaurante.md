@@ -31,8 +31,6 @@ P5. O caso de uso volta para o caso de uso base em {O usuário seleciona uma cat
 
 ## Fluxos Alternativos:  
 
-<a name="a1"/>    
-
 ### A1 O usuário clica no botão cancelar.  
 
 A1.1. O usuário clica no botão cancelar do formulário. ([IV005](https://eng-sw.github.io/es1-ds3-gruposemnome/enviarMaterialRestaurante.html))  
