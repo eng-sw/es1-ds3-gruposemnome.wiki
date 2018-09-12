@@ -9,7 +9,8 @@
 ### Especificação de Casos de Uso  
  - [CdU001 - Especificação Do Caso De Uso Enviar Conteúdo](./CdU001–Especificacao-Do-Caso-De-Uso-Enviar-Conteúdo)
  - [CdU002 - Especificação Do Caso De Uso Enviar Conteúdo Categoria Restaurante](./CdU002–Especificação-do-Caso-de-Uso-Enviar-Conteúdo-Categoria-Restaurante)
- - [CdU003 - Especificação Do Caso De Uso Gerenciar Material](./CdU003–Especificação-do-Caso-de-Uso-Gerenciar-Material)
+ - [CdU003 - Especificação Do Caso De Uso Gerar Alerta](./CdU003-–Especificação-do-Caso-de-Uso-Gerar-Alerta)
+ - [CdU004 - Especificação Do Caso De Uso Gerenciar Material](./CdU003–Especificação-do-Caso-de-Uso-Gerenciar-Material)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
