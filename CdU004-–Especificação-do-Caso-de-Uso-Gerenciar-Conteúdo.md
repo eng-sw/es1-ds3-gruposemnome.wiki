@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador se autentica no sistema. ([IV002](https://eng-sw.github.io/es1-ds3-gruposemnome/loginADM.html)) (E1)  
+P1. O administrador se autentica no sistema. ([IV002](https://eng-sw.github.io/es1-ds3-gruposemnome/loginADM.html)) ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta#e1-o-sistema-n%C3%A3o-consegue-conex%C3%A3o-com-a-internet))  
 
 P2. O sistema apresenta a tela de administrador. (IV003)  
 
