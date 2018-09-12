@@ -15,11 +15,17 @@ Data|Versão|Descrição|Autor
  - Secundário: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
-P1. O administrador se autentica no sistema. (IV002) (E1)
-P2. O sistema apresenta a tela de administrador. (IV003)
-P3. O administrador clica em caixa de conteúdos. (E2)
-P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004)
-P5. O administrador seleciona um material. (A1) (A2) (A3)   
+
+P1. O administrador se autentica no sistema. (IV002) (E1)  
+
+P2. O sistema apresenta a tela de administrador. (IV003)  
+
+P3. O administrador clica em caixa de conteúdos. (E2)  
+
+P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004)  
+
+P5. O administrador seleciona um material. (A1) (A2)  
+ 
 
 ## Fluxos Alternativos:  
 
@@ -27,17 +33,23 @@ P5. O administrador seleciona um material. (A1) (A2) (A3)
 
 ### A1 O administrador seleciona o botão submeter.  
 
-A1.1. Após o administrador selecionar um material, ele clica em submeter.
-A2.2. O sistema exibe uma mensagem de confirmação. (MSG007)
-A3.3. O conteúdo é submetido.
+A1.1. Após o administrador selecionar um material, ele clica em submeter.  
+
+A2.2. O sistema exibe uma mensagem de confirmação. (MSG007)  
+
+A3.3. O conteúdo é submetido.  
+
 A3.4. O caso de uso se encerra.
 
 ### A2 O administrador seleciona o botão excluir
 
-A2.2. Após o administrador selecionar um material, ele clica em excluir.
-A2.2. O sistema exibe uma mensagem de confirmação.
+A2.2. Após o administrador selecionar um material, ele clica em excluir.  
+
+A2.2. O sistema exibe uma mensagem de confirmação.  
+
 A3.3. O conteúdo é excluído. (inclui [CdU003 - Especificação do Caso de Uso Gerar Alerta](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta))
 A3.4. O caso de uso se encerra.
+
 
 ## Fluxos de Exceção:  
 
@@ -45,7 +57,11 @@ A3.4. O caso de uso se encerra.
 E1.1.  
 
 ### E2. Caso não tenha nenhum conteúdo na caixa de conteúdos.
-E2.1. O administrador clica em caixa de conteúdos em P3.
-E2.2. O sistema retorna a lista de conteúdos.
-E2.3. O administrador sai da página e retorna a página inicial.
+
+E2.1. O administrador clica em caixa de conteúdos em P3.  
+
+E2.2. O sistema retorna a lista de conteúdos.  
+
+E2.3. O administrador sai da página e retorna a página inicial.  
+
 E2.4. O caso de uso se encerra.
