@@ -55,8 +55,10 @@ A3.4. O caso de uso se encerra.
 ## Fluxos de Exceção:  
 
 ### E1. Autenticação Inválida de Administrador.
-E1.1.  O sistema informa que há um erro de dado invalido.(RGN007)
+E1.1.  O sistema informa que há um erro de dado invalido.(RGN007,MSG006)
+
 E1.2. O administrador deve informar os dados novamente.
+
 E1.3 Caso de uso se encerra.
 
 ### E2. Caso não tenha nenhum conteúdo na caixa de conteúdos.
