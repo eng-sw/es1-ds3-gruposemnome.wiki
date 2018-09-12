@@ -22,18 +22,16 @@ P2. O sistema apresenta a tela de administrador. (IV003(https://eng-sw.github.io
 
 P3. O administrador clica em caixa de conteúdos. ([E2](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#e2-caso-n%C3%A3o-tenha-nenhum-conte%C3%BAdo-na-caixa-de-conte%C3%BAdos))  
 
-P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004)  
+P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004(https://eng-sw.github.io/es1-ds3-gruposemnome/LISTADEDADOS.html))  
 
 P5. O administrador seleciona um material. ([A1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a1-o-administrador-seleciona-o-bot%C3%A3o-submeter)) ([A2](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a2-o-administrador-seleciona-o-bot%C3%A3o-excluir))  
  
 
-## Fluxos Alternativos:  
-
-<a name="a1"/>    
+## Fluxos    
 
 ### A1 O administrador seleciona o botão submeter.  
 
-A1.1. Após o administrador selecionar um material, ele clica em submeter. (IV005)  
+A1.1. Após o administrador selecionar um material, ele clica em submeter. (IV005(https://eng-sw.github.io/es1-ds3-gruposemnome/telaGerenciarConteudo.html))  
 
 A2.2. O sistema exibe uma mensagem de confirmação. ([MSG007](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg007))  
 
