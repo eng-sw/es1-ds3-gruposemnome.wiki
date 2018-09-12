@@ -48,6 +48,7 @@ A2.2. Após o administrador selecionar um material, ele clica em excluir.
 A2.2. O sistema exibe uma mensagem de confirmação.  
 
 A3.3. O conteúdo é excluído. (inclui [CdU003 - Especificação do Caso de Uso Gerar Alerta](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta))
+
 A3.4. O caso de uso se encerra.
 
 
