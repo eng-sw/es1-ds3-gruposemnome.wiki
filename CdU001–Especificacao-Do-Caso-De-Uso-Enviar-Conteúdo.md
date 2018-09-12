@@ -8,9 +8,9 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante)>(Gerar Alerta de Email)"/>  
 
-Resumo: resumo do caso de uso.  
+**Resumo**: Esse caso de uso é voltado para envio dos materiais que estarão presentes na categoria restaurante do site, após o envio desse material um email é enviado avisando que existe um novo conteúdo a ser analisado..  
 
-Tipo: Abstrato  
+**Tipo**: Abstrato  
 
 **Atores**:  
  
