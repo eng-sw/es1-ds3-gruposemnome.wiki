@@ -8,7 +8,8 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante)>(Gerar Alerta de Email)"/>
 
-*Resumo*: resumo do caso de uso.  
+*Resumo*: Especificação caso de uso utilizado para enviar um novo arquivo na categoria restaurante. 
+  
 *Tipo*: Concreto / Abstrato  
 *Atores*:  
  - Primário: Definir o ator primário  
