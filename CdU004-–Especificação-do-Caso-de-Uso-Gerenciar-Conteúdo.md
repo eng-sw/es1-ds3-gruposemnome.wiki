@@ -6,10 +6,10 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="es1-ds3-gruposemnome/fotoGitt.jpg"/>
+<img src="https://github.com/eng-sw/es1-ds3-gruposemnome/blob/master/fotoGitt.jpg"/>
 
-*Resumo*: resumo do caso de uso.  
-*Tipo*: Concreto / Abstrato  
+*Resumo*: O administrador gerencia todos os materiais enviados para o site podendo escolher os que ser o mesmo será postado ou não, caso não seja emite um email avisado a não postagem.  
+*Tipo*: Concreto   
 *Atores*:  
  - Primário: Definir o ator primário  
  - Secundário: Definir o(s) ator(es) secundário(s), se houver  
