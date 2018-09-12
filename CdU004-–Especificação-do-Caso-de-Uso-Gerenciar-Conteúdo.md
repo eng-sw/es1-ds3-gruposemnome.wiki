@@ -35,7 +35,7 @@ P5. O administrador seleciona um material. ([A1](https://github.com/eng-sw/es1-d
 
 A1.1. Após o administrador selecionar um material, ele clica em submeter. (IV005)  
 
-A2.2. O sistema exibe uma mensagem de confirmação. (MSG007)  
+A2.2. O sistema exibe uma mensagem de confirmação. ([MSG007](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg007))  
 
 A3.3. O conteúdo é submetido.  
 
