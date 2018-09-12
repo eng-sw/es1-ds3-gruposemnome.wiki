@@ -15,39 +15,37 @@ Data|Versão|Descrição|Autor
  - Secundário: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
-P1. Em {O usuário seleciona uma categoria}  
-  
-P2. O sistema apresenta o formulário de envio de parecer de restaurante. (IV001) ([RNG002](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng002)) ([A1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU002%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Enviar-Conte%C3%BAdo-Categoria-Restaurante#a1-o-usu%C3%A1rio-clica-no-bot%C3%A3o-cancelar))
-
-P3. O usuário preenche as informações.  
-    
-P4. O usuário requisita o envio do parecer.  ([RNG006](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#rng006))  
-
-P5. O sistema valida se já foi enviado algum parecer por aquele usuário no dia.  ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU002%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Enviar-Conte%C3%BAdo-Categoria-Restaurante#e1-o-usu%C3%A1rio-tenta-enviar-mais-de-um-parecer-por-dia))
-
-P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))  
-
-P6. O caso de uso volta para o caso de uso base em {O usuário seleciona uma categoria}.
-
+P1. O administrador se autentica no sistema. (IV002) (E1)
+P2. O sistema apresenta a tela de administrador. (IV003)
+P3. O administrador clica em caixa de conteúdos. (E2)
+P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004)
+P5. O administrador seleciona um material. (A1) (A2) (A3)   
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1 O usuário clica no botão cancelar.  
+### A1 O administrador seleciona o botão submeter.  
 
-A1.1. O usuário clica no botão cancelar do formulário. (IV005)  
+A1.1. Após o administrador selecionar um material, ele clica em submeter.
+A2.2. O sistema exibe uma mensagem de confirmação. (MSG007)
+A3.3. O conteúdo é submetido.
+A3.4. O caso de uso se encerra.
 
-A1.2. O sistema exibe uma mensagem de confirmação. ([MSG006](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg003))  
+### A2 O administrador seleciona o botão excluir
 
-A1.3. O caso de uso se encerra.  
+A2.2. Após o administrador selecionar um material, ele clica em excluir.
+A2.2. O sistema exibe uma mensagem de confirmação.
+A3.3. O conteúdo é excluído. (inclui [CdU003 - Especificação do Caso de Uso Gerar Alerta](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta))
+A3.4. O caso de uso se encerra.
 
 ## Fluxos de Exceção:  
 
-### E1. O usuário tenta enviar mais de um parecer por dia.  
+### E1. Autenticação Inválida de Administrador.
+E1.1.  
 
-E1.1 Em P5 o sistema valida se aquele usuário já enviou algum parecer no dia.  
-
-E1.2 O sistema envia uma mensagem de erro ao usuário. ([MSG004](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg004))  
-
-E1.3 O caso de uso se encerra.  
+### E2. Caso não tenha nenhum conteúdo na caixa de conteúdos.
+E2.1. O administrador clica em caixa de conteúdos em P3.
+E2.2. O sistema retorna a lista de conteúdos.
+E2.3. O administrador sai da página e retorna a página inicial.
+E2.4. O caso de uso se encerra.
