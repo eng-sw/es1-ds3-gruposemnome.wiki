@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador se autentica no sistema. (IV002) (E1)  
+P1. O administrador se autentica no sistema. ([IV002](https://eng-sw.github.io/es1-ds3-gruposemnome/loginADM.html)) (E1)  
 
 P2. O sistema apresenta a tela de administrador. (IV003)  
 
@@ -33,7 +33,7 @@ P5. O administrador seleciona um material. (A1) (A2)
 
 ### A1 O administrador seleciona o botão submeter.  
 
-A1.1. Após o administrador selecionar um material, ele clica em submeter.  
+A1.1. Após o administrador selecionar um material, ele clica em submeter. (IV005)  
 
 A2.2. O sistema exibe uma mensagem de confirmação. (MSG007)  
 
