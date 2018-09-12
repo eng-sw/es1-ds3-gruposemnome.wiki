@@ -34,6 +34,13 @@ P5. O caso de uso se encerra.
   
 
 # Fluxos Alternativos:  
+### A1 O usuário clica no botão cancelar.  
+
+A1.1. O usuário clica no botão cancelar do formulário. ([IV005](https://eng-sw.github.io/es1-ds3-gruposemnome/enviarMaterialRestaurante.html))  
+
+A1.2. O sistema exibe uma mensagem de confirmação. ([MSG003](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg003))  
+
+A1.3. O caso de uso se encerra.
 
 # Fluxos de Exceção:  
 
