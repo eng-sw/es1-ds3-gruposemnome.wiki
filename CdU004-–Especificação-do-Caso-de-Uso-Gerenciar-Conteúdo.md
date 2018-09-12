@@ -20,11 +20,11 @@ P1. O administrador se autentica no sistema. ([IV002](https://eng-sw.github.io/e
 
 P2. O sistema apresenta a tela de administrador. (IV003)  
 
-P3. O administrador clica em caixa de conteúdos. (E2)  
+P3. O administrador clica em caixa de conteúdos. ([E2](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#e2-caso-n%C3%A3o-tenha-nenhum-conte%C3%BAdo-na-caixa-de-conte%C3%BAdos))  
 
 P4. O sistema apresenta os conteúdos enviados pelos usuários. (IV004)  
 
-P5. O administrador seleciona um material. (A1) (A2)  
+P5. O administrador seleciona um material. ([A1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a1-o-administrador-seleciona-o-bot%C3%A3o-submeter)) ([A2](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerenciar-Conte%C3%BAdo#a2-o-administrador-seleciona-o-bot%C3%A3o-excluir))  
  
 
 ## Fluxos Alternativos:  
