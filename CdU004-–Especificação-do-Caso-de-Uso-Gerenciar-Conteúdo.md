@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 
 <img src="https://github.com/eng-sw/es1-ds3-gruposemnome/blob/master/fotoGitt.jpg"/>
 
-**Resumo**: O administrador gerencia todos os materiais enviados para o site podendo escolher os que ser o mesmo será postado ou não, caso não seja emite um email avisado a não postagem.  
+**Resumo**: O administrador gerencia todos os materiais enviados para o site podendo escolher os que serão  postado ou não, caso não seja emite um email avisado a não postagem.  
 **Tipo**: Concreto   
 **Atores**:  
  - Primário: Definir o ator primário  
