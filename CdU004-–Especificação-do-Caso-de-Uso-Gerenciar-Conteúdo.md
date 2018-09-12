@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="es1-ds3-gruposemnome/fotoGitt.jpg"/>
+<img src="  es1-ds3-gruposemnome/fotoGitt.jpg "/>
 
 *Resumo*: resumo do caso de uso.  
 *Tipo*: Concreto / Abstrato  
