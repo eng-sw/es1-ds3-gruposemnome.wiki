@@ -20,7 +20,8 @@ Formulário  categoria Filme contendo: nome, idade, e-mail,diretor,categoria,res
 Dados informados incorretamente, como por exemplo: dados não preenchidos, email não cadastrado, formato de imagem não aceito pelo sistema.
 ### RNG006
 O usuário pode apenas fazer um envio de parecer diário.
-
+### RGN007
+O administrador pode não ser cadastrado e login e/ou senha podem estar incorretos.
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
@@ -45,3 +46,6 @@ Conteúdo: Erro! Você já enviou um parecer hoje.
 Título: Erro ao enviar email aos envolvidos.
 Conteúdo: Sem conexão com a internet, por favor, tente novamente! Os emails não foram enviados.
 
+###MSG006:
+Título: Erro de autenticação do usuário.
+Conteúdo: Não foi possível realizar seu login como administrador. Verifique seus dados.
