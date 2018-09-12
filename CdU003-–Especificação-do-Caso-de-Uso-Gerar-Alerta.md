@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor
 
 P1. Em {O sistema requisita envio de conteúdo}  
 
-P2. O sistema gera alertas por email para todos os envolvidos. (E1)  
+P2. O sistema gera alertas por email para todos os envolvidos. ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta#e1-o-sistema-n%C3%A3o-consegue-conex%C3%A3o-com-a-internet))  
 
 P3. O caso de uso volta para o caso de uso base em {O sistema requisita envio de conteúdo}.  
 
