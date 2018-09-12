@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |1.0||
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[Usuário]-(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante),(Enviar Conteúdo Categoria Restaurante)^(<<abstract>> Enviar Conteúdo),(Enviar Conteúdo Categoria Restaurante)>(Gerar Alerta de Email)"/>
 
 *Resumo*: resumo do caso de uso.  
 *Tipo*: Concreto / Abstrato  
