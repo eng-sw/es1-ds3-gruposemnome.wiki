@@ -49,3 +49,7 @@ Conteúdo: Sem conexão com a internet, por favor, tente novamente! Os emails n�
 ### MSG006:
 Título: Erro de autenticação do usuário.
 Conteúdo: Não foi possível realizar seu login como administrador. Verifique seus dados.
+
+### MSG007:
+Título: Conteúdo submetido.
+Conteúdo: Seu conteúdo submetido com sucesso.
