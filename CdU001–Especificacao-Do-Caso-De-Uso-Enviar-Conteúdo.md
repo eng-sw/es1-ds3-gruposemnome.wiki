@@ -26,7 +26,7 @@ P2. O sistema apresenta um menu estendido com categorias. ([IV001](https://eng-s
 
 P3. {O usuário seleciona uma categoria}.  
 
-P4. O sistema requisita envio de conteúdo. (inclui [CdU004 - Especificação do Caso de Uso Gerar Alerta](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU004-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta))  ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU001%E2%80%93Especificacao-Do-Caso-De-Uso-Enviar-Conte%C3%BAdo#e1-o-usu%C3%A1rio-informa-dados-inv%C3%A1lidos))
+P4. O sistema requisita envio de conteúdo. (inclui [CdU003 - Especificação do Caso de Uso Gerar Alerta](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU003-%E2%80%93Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-Gerar-Alerta)  ([E1](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/CdU001%E2%80%93Especificacao-Do-Caso-De-Uso-Enviar-Conte%C3%BAdo#e1-o-usu%C3%A1rio-informa-dados-inv%C3%A1lidos))
 
 P5. O sistema exibe mensagem de confirmação. ([MSG001](https://github.com/eng-sw/es1-ds3-gruposemnome/wiki/regras_mensagens#msg001))
 
